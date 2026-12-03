@@ -30,8 +30,8 @@ jobs:
         with:
           host: ${{ secrets.HOST }}
           username: ${{ secrets.USERNAME }}
-          key: ${{ secrets.SSH_PRIVATE_KEY_SED_DEV }}
+          key: ${{ secrets.SSH_PRIVATE_KEY_TAPAS_STUDIO }}
 
           source: "./*"
 
-          target: "~/public_html/sed-dev.myconcept.website"
+          target: "~/public_html/tapas-studio.myconcept.website"
