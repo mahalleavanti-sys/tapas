@@ -5,6 +5,8 @@ on:
     branches:
       - main
 
+  workflow_dispatch:
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -17,21 +19,37 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
+          extensions: mbstring, xml, ctype, iconv, intl, pdo_mysql, zip, curl, fileinfo, bcmath
+          coverage: none
+
+      - name: Validate PHP Version
+        run: php -v
 
       - name: Install Composer Dependencies
-        run: composer install --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-req=php
+        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
 
-      - name: Clean Git History Before Upload
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install Node Dependencies
+        run: npm ci
+
+      - name: Build Frontend Assets
+        run: npm run build
+
+      - name: Remove Git History
         run: rm -rf .git
 
       - name: Upload Project Files to cPanel
         uses: appleboy/scp-action@v0.1.7
-
         with:
           host: ${{ secrets.HOST }}
           username: ${{ secrets.USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY_TAPAS_STUDIO }}
-
-          source: "./*"
-
+          source: "./"
           target: "~/public_html/tapas-studio.myconcept.website"
+          overwrite: true
+          rm: false
