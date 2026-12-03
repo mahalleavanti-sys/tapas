@@ -16,7 +16,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.4'
+          php-version: "8.4"
 
       - name: Install Composer Dependencies
         run: composer install --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-req=php
@@ -34,4 +34,4 @@ jobs:
 
           source: "./*"
 
-          target: "~/public_html/tapas-studio.myconcept.website"
+          target: "/home/myconcept/public_html/tapas-studio.myconcept.website/"
