@@ -35,3 +35,4 @@ jobs:
           source: "./*"
 
           target: "/home/myconcept/public_html/tapas-studio.myconcept.website/"
+          EXCLUDE: "/.git/, /.github/, /README.md, /.gitignore, /.user.ini, /php.ini"
