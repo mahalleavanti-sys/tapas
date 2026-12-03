@@ -1,0 +1,37 @@
+name: Deploy PHP Project
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+
+      - name: Install Composer Dependencies
+        run: composer install --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-req=php
+
+      - name: Clean Git History Before Upload
+        run: rm -rf .git
+
+      - name: Upload Project Files to cPanel
+        uses: appleboy/scp-action@v0.1.7
+
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_PRIVATE_KEY_TAPAS_STUDIO }}
+
+          source: "./*"
+
+          target: "~/public_html/tapas-studio.myconcept.website"
