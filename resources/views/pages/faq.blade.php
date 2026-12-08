@@ -35,46 +35,66 @@
                                     <h4 class="title"><span id="faq1">FAQ</span></h4>
                                     <div class="mfn-acc faq_wrapper open1st">
                                         <div class="question">
-                                            <div class="title"> <span class="num">1.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>What is yoga? </div>
-                                            <div class="answer"> Yoga is a holistic practice originating from ancient India that combines physical postures (asanas), breath control (pranayama), meditation, and ethical principles to promote overall well-being.</div>
+                                            <div class="title"> <span class="num">1.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Do I need prior experience to join? </div>
+                                            <div class="answer"> No. All our classes welcome beginners, and instructors guide you step by step.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">2.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i> What are the benefits of practicing yoga?</div>
-                                            <div class="answer"> Yoga offers numerous benefits, including increased flexibility, strength, and balance, reduced stress and anxiety, improved posture and body awareness, enhanced focus and concentration, and a sense of inner peace and harmony.</div>
+                                            <div class="title"> <span class="num">2.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i> What should I wear and bring?</div>
+                                            <div class="answer"> Comfortable, flexible clothing, a water bottle, and a small towel. Please bring your own yoga mat if you have one.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">3.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Do I need to be flexible to do yoga? </div>
-                                            <div class="answer"> No, you don't need to be flexible to start practicing yoga. Yoga is accessible to people of all ages and fitness levels. Regular practice gradually improves flexibility along with other physical and mental aspects. </div>
+                                            <div class="title"> <span class="num">3.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Can I try a class before enrolling? </div>
+                                            <div class="answer"> Yes. We offer a trial class so you can experience it first.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">4.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>What equipment do I need for yoga?</div>
-                                            <div class="answer">You can practice yoga with minimal equipment. A yoga mat is helpful for cushioning and grip during poses. Comfortable clothing that allows freedom of movement is also recommended. Depending on your practice, props like blocks, straps, and blankets may be used to support certain poses.</div>
+                                            <div class="title"> <span class="num">4.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Are classes suitable for all ages?</div>
+                                            <div class="answer"> Yes, though some sessions suit specific age groups or levels. Please tell us about your age and needs, and we'll recommend the right batch.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">5.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>How often should I practice yoga?</div>
-                                            <div class="answer">The frequency of practice depends on your goals and schedule. For general well-being, 2-3 sessions per week can be beneficial. However, consistency is key, so find a schedule that works for you and stick to it.</div>
-                                        </div>
-
-                                        <div class="question">
-                                            <div class="title"> <span class="num">6.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>What types of yoga are there?</div>
-                                            <div class="answer">There are various styles of yoga, ranging from gentle and meditative to dynamic and physically challenging. Some popular styles include Hatha, Vinyasa, Ashtanga, Kundalini, Yin, and Restorative yoga. Explore different styles to find what suits your preferences and goals.</div>
-                                        </div>
-                                        <div class="question">
-                                            <div class="title"> <span class="num">7.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Can I do yoga if I have injuries or health conditions?</div>
-                                            <div class="answer">It's important to consult your healthcare provider before starting yoga, especially if you have any medical conditions or injuries. Many yoga classes offer modifications and variations to accommodate different needs, and a skilled instructor can guide you safely.</div>
+                                            <div class="title"> <span class="num">5.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>I have a medical condition or injury. Can I still join?</div>
+                                            <div class="answer">Often yes, but please consult your doctor first and inform your instructor before the class so that they can guide you safely.</div>
                                         </div>
 
                                         <div class="question">
-                                            <div class="title"> <span class="num">8.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Is yoga only about physical postures?</div>
-                                            <div class="answer">While physical postures (asanas) are a significant aspect of yoga, the practice also includes breathwork (pranayama), meditation, relaxation techniques, and ethical principles (such as kindness, truthfulness, and non-harming) that promote a balanced and mindful lifestyle.</div>
+                                            <div class="title"> <span class="num">6.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>How do I book a class or make payments?</div>
+                                            <div class="answer">Contact us by phone, WhatsApp or the website form.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">9.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Can yoga help with stress and anxiety?</div>
-                                            <div class="answer">Yes, yoga is known for its stress-relieving benefits. Mindful movement, deep breathing, and relaxation techniques practiced in yoga can reduce stress hormones, calm the mind, and improve overall mental well-being.</div>
+                                            <div class="title"> <span class="num">7.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Which type of yoga is best for beginners?</div>
+                                            <div class="answer">Beginner or gentle Hatha yoga is a good start, building a strong foundation in posture and breathing.</div>
+                                        </div>
+
+                                        <div class="question">
+                                            <div class="title"> <span class="num">8.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Will yoga help with weight loss or flexibility?</div>
+                                            <div class="answer">Regular practice improves flexibility, strength and body awareness and can support weight management alongside a healthy lifestyle. Results vary from person to person.</div>
                                         </div>
                                         <div class="question">
-                                            <div class="title"> <span class="num">10.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>How do I get started with yoga?</div>
-                                            <div class="answer">To begin, find a beginner-friendly class or online tutorial. Start with simple poses, focus on breathing, and gradually build your practice. Listen to your body, be patient with yourself, and enjoy the journey of self-discovery and wellness through yoga.</div>
+                                            <div class="title"> <span class="num">9.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Is yoga safe for seniors or those with back problems?</div>
+                                            <div class="answer">Gentle and therapeutic classes are suitable, with appropriate modifications. Please consult your doctor and inform the instructor.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">10.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>I have two left feet. Will I be able to follow?</div>
+                                            <div class="answer"> Absolutely! The routines are simple, and nobody is judged. Everyone dances at their own level.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">11.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Is Zumba good for weight loss?</div>
+                                            <div class="answer"> It's an effective cardio workout that burns calories, and combined with a balanced diet it supports weight management.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">12.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Is Zumba too intense for beginners?</div>
+                                            <div class="answer"> No. You can adjust the intensity to your own pace.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">13.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>I can't sit still or quiet my mind. Is meditation for me?</div>
+                                            <div class="answer"> Yes. That's exactly why people begin meditating. Our guided sessions help you build focus gradually.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">14.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>How long before I see benefits?</div>
+                                            <div class="answer">Many people feel calmer after a few sessions, though the deeper benefits come with regular practice.</div>
+                                        </div>
+                                        <div class="question">
+                                            <div class="title"> <span class="num">15.</span><i class="icon-plus acc-icon-plus"></i><i class="icon-minus acc-icon-minus"></i>Is meditation religious?</div>
+                                            <div class="answer">Our sessions are secular and focus on mindfulness, breathing and relaxation. Anyone of any belief or background is welcome.</div>
                                         </div>
                                     </div>
                                 </div>

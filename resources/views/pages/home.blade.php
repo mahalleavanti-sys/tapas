@@ -141,10 +141,10 @@
                         data-paddingtop="[0,0,0,0]" data-paddingright="[0,0,0,0]"
                         data-paddingbottom="[0,0,0,0]" data-paddingleft="[0,0,0,0]"
                         style="z-index: 12; white-space: nowrap; font-size: 40px; line-height: 50px; font-weight: 700; color: #17543e; letter-spacing: 0px;font-family:Caudex;">
-                        The natural
-                        <br> way of gaining
-                        <br> a perfect body
-                        <br> & mind
+                        Mind. Body. Balance.
+                       <p> Meditation, Dance & Zumba, and Yoga:</p>
+                         <p>guided by experienced instructors,</p>
+                        <p>designed for every age and fitness level.</p>
                     </div>
                 </div>
                 <div class="tp-bannertimer tp-bottom" style="visibility: hidden !important;"></div>

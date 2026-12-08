@@ -17,7 +17,7 @@
                                 </div>
                                 <div class="column mcb-column one-second column_column">
                                     <div class="column_attr clearfix align_center">
-                                        <h2>The natural way of gaining perfect body & health</h2>
+                                        <h2>Meet the People Behind Your Wellness Journey</h2>
                                     </div>
                                 </div>
                             </div>
@@ -106,7 +106,7 @@
                                 <div class="column mcb-column one column_column">
                                     <div class="column_attr clearfix" style="background-image:url('{{ asset('assets/images/quites.png') }}');background-repeat:no-repeat;background-position:left top;padding:20px 20px;">
                                         <p class="big">
-                                            Tapas Yoga Studio has transformed my life! The instructors are incredibly knowledgeable and supportive, guiding me on a journey of self-discovery and inner peace. Highly recommend!
+                                            Meditation has changed how I handle stress. The sessions are calming and easy to follow, even for a complete beginner.
                                         </p>
                                         <hr class="no_line" style="margin: 0 auto 20px;">
                                         <p class="themecolor">
@@ -130,7 +130,7 @@
                                 <div class="column mcb-column one column_column">
                                     <div class="column_attr clearfix" style="background-image:url('{{ asset('assets/images/quites.png') }}');background-repeat:no-repeat;background-position:left top;padding:20px 20px;">
                                         <p class="big">
-                                            As a beginner, I was nervous about starting yoga. Tapas Yoga Studio made me feel welcome and comfortable from day one. Now I can't imagine my life without yoga.
+                                           I started with a trial class out of curiosity, and now I look forward to my Yoga sessions every morning. My back pain has eased and I feel more energetic through the day.
                                         </p>
                                         <hr class="no_line" style="margin: 0 auto 20px;">
                                         <p class="themecolor">
@@ -154,7 +154,7 @@
                                 <div class="column mcb-column one column_column">
                                     <div class="column_attr clearfix" style="background-image:url('{{ asset('assets/images/quites.png') }}');background-repeat:no-repeat;background-position:left top;padding:20px 20px;">
                                         <p class="big">
-                                            Tapas Yoga Studio is a sanctuary for mind, body, and soul. The instructors are passionate, the community is supportive, and the benefits are life-changing. Grateful to be a part of this journey.
+                                            Zumba here is so much fun that I forget I'm exercising! The instructors are encouraging, and I've lost weight and gained confidence.
                                         </p>
                                         <hr class="no_line" style="margin: 0 auto 20px;">
                                         <p class="themecolor">
@@ -178,7 +178,7 @@
                                 <div class="column mcb-column one column_column">
                                     <div class="column_attr clearfix" style="background-image:url('{{ asset('assets/images/quites.png') }}');background-repeat:no-repeat;background-position:left top;padding:20px 20px;">
                                         <p class="big">
-                                            After a stressful day, Tapas Yoga Studio is my escape. The relaxation techniques and mindfulness practices have helped me manage stress and improve my overall well-being. Highly recommend it to everyone.
+                                            The atmosphere is warm and non-judgmental. Whatever your age or fitness level, you feel welcome.
                                         </p>
                                         <hr class="no_line" style="margin: 0 auto 20px;">
                                         <p class="themecolor">

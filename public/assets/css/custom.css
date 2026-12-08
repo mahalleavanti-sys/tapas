@@ -63,6 +63,14 @@
     color: #444 !important;
 }
 
+div#slider-1-layer-4 p {
+    margin: 0 !important;
+    padding: 0;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+    color: #444 !important;
+}
+
 @media only screen and (max-width: 959px) {
     .feature_list ul {
         grid-template-columns: repeat(2, 1fr) !important;
@@ -93,7 +101,7 @@
         flex-wrap: nowrap !important;
     }
 
-    .section_wrapper .cta-buttons-row .mcb-wrap-inner > .column.one-second {
+    .section_wrapper .cta-buttons-row .mcb-wrap-inner>.column.one-second {
         width: auto !important;
         max-width: 50% !important;
         flex: 0 1 auto !important;
@@ -139,7 +147,7 @@
         flex-wrap: nowrap !important;
     }
 
-    .section_wrapper .cta-buttons-row .mcb-wrap-inner > .column.one-second {
+    .section_wrapper .cta-buttons-row .mcb-wrap-inner>.column.one-second {
         width: auto !important;
         max-width: 50% !important;
         flex: 0 1 auto !important;
